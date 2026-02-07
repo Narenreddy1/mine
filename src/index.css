@@ -1,0 +1,7 @@
+
+@import "tailwindcss";
+
+body {
+  background-color: #fce7f3; /* Light pink background */
+  font-family: 'Arial', sans-serif;
+}
